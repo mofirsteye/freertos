@@ -1,19 +1,48 @@
 Dependencies for Project 'rtos_g431', Target 'rtos_g431': (DO NOT MODIFY !)
-F (startup_stm32g431xx.s)(0x6A193946)(--cpu Cortex-M4.fp -g --apcs=interwork --pd "__MICROLIB SETA 1"-I.\RTE\_rtos_g431-ID:\app\keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include-ID:\app\keil_v5\ARM\PACK\Keil\STM32G4xx_DFP\1.5.0\Drivers\CMSIS\Device\ST\STM32G4xx\Include--pd "__UVISION_VERSION SETA 526" --pd "_RTE_ SETA 1" --pd "STM32G431xx SETA 1"--list startup_stm32g431xx.lst --xref -o rtos_g431\startup_stm32g431xx.o --depend rtos_g431\startup_stm32g431xx.d)
-F (..\Core\Inc\FreeRTOSConfig.h)(0x6A181A26)()
-F (..\Core\Inc\app\app_key.h)(0x6A1936C5)()
-F (..\Core\Inc\bsp\bsp_Key_scan.h)(0x6A193A3D)()
-F (..\Core\Inc\drivers\drivers_Key_GetNum.h)(0x6A193992)()
-F (..\Core\Src\app\app_Key.c)(0x6A1936C0)(--c99 -c --cpu Cortex-M4.fp -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32G4xx_HAL_Driver/Inc -I ../Drivers/STM32G4xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32G4xx/Include -I ../Drivers/CMSIS/Include -I ../Freertos/include -I ../Freertos/portable -I ../Core/Inc/drivers -I ../Core/Inc/bsp -I ../Core/Inc/app-I.\RTE\_rtos_g431-ID:\app\keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include-ID:\app\keil_v5\ARM\PACK\Keil\STM32G4xx_DFP\1.5.0\Drivers\CMSIS\Device\ST\STM32G4xx\Include-D__UVISION_VERSION="526" -D_RTE_ -DSTM32G431xx -DUSE_HAL_DRIVER -DSTM32G431xx-o rtos_g431\app_key.o --omf_browse rtos_g431\app_key.crf --depend rtos_g431\app_key.d)
-I (../Core/Inc/app/app_key.h)(0x6A1936C5)
+F (startup_stm32g431xx.s)(0x6A194384)(--cpu Cortex-M4.fp -g --apcs=interwork --pd "__MICROLIB SETA 1"-I.\RTE\_rtos_g431-ID:\app\keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include-ID:\app\keil_v5\ARM\PACK\Keil\STM32G4xx_DFP\1.5.0\Drivers\CMSIS\Device\ST\STM32G4xx\Include--pd "__UVISION_VERSION SETA 526" --pd "_RTE_ SETA 1" --pd "STM32G431xx SETA 1"--list startup_stm32g431xx.lst --xref -o rtos_g431\startup_stm32g431xx.o --depend rtos_g431\startup_stm32g431xx.d)
+F (..\Core\Inc\FreeRTOSConfig.h)(0x6A194AEB)()
+F (..\Core\Inc\app\app_key.h)(0x6A194ADC)()
+F (..\Core\Inc\app\freertos_demo.h)(0x6A1949DA)()
+F (..\Core\Inc\bsp\bsp_Key_scan.h)(0x6A1944F0)()
+F (..\Core\Inc\drivers\drivers_Key_GetNum.h)(0x6A193AD3)()
+F (..\Core\Src\app\app_Key.c)(0x6A194A2A)(--c99 -c --cpu Cortex-M4.fp -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32G4xx_HAL_Driver/Inc -I ../Drivers/STM32G4xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32G4xx/Include -I ../Drivers/CMSIS/Include -I ../Freertos/include -I ../Freertos/portable -I ../Core/Inc/drivers -I ../Core/Inc/bsp -I ../Core/Inc/app-I.\RTE\_rtos_g431-ID:\app\keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include-ID:\app\keil_v5\ARM\PACK\Keil\STM32G4xx_DFP\1.5.0\Drivers\CMSIS\Device\ST\STM32G4xx\Include-D__UVISION_VERSION="526" -D_RTE_ -DSTM32G431xx -DUSE_HAL_DRIVER -DSTM32G431xx-o rtos_g431\app_key.o --omf_browse rtos_g431\app_key.crf --depend rtos_g431\app_key.d)
+I (../Core/Inc/app/app_key.h)(0x6A194ADC)
 I (D:\app\keil_v5\ARM\ARMCC\include\stdint.h)(0x599EDB3E)
-I (../Core/Inc/bsp/bsp_key_scan.h)(0x6A193A3D)
-F (..\Core\Src\bsp\bsp_Key_Scan.c)(0x6A193A97)(--c99 -c --cpu Cortex-M4.fp -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32G4xx_HAL_Driver/Inc -I ../Drivers/STM32G4xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32G4xx/Include -I ../Drivers/CMSIS/Include -I ../Freertos/include -I ../Freertos/portable -I ../Core/Inc/drivers -I ../Core/Inc/bsp -I ../Core/Inc/app-I.\RTE\_rtos_g431-ID:\app\keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include-ID:\app\keil_v5\ARM\PACK\Keil\STM32G4xx_DFP\1.5.0\Drivers\CMSIS\Device\ST\STM32G4xx\Include-D__UVISION_VERSION="526" -D_RTE_ -DSTM32G431xx -DUSE_HAL_DRIVER -DSTM32G431xx-o rtos_g431\bsp_key_scan.o --omf_browse rtos_g431\bsp_key_scan.crf --depend rtos_g431\bsp_key_scan.d)
-I (../Core/Inc/bsp/bsp_key_scan.h)(0x6A193A3D)
+I (../Core/Inc/bsp/bsp_key_scan.h)(0x6A1944F0)
+I (../Freertos/include/FreeRTOS.h)(0x69C136AA)
+I (D:\app\keil_v5\ARM\ARMCC\include\stddef.h)(0x599EDB3C)
+I (../Core/Inc/FreeRTOSConfig.h)(0x6A194AEB)
+I (../Drivers/CMSIS/Device/ST/STM32G4xx/Include/system_stm32g4xx.h)(0x6A180AE2)
+I (../Freertos/include/projdefs.h)(0x69C136AA)
+I (../Freertos/include/portable.h)(0x69C136AA)
+I (../Freertos/include/deprecated_definitions.h)(0x69C136AA)
+I (../Freertos/portable/portmacro.h)(0x69C136AC)
+I (../Freertos/include/mpu_wrappers.h)(0x69C136AA)
+I (../Freertos/include/task.h)(0x69C136AA)
+I (../Freertos/include/list.h)(0x69C136AA)
+I (../Freertos/include/queue.h)(0x69C136AA)
+F (..\Core\Src\app\freertos_demo.c)(0x6A194A14)(--c99 -c --cpu Cortex-M4.fp -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32G4xx_HAL_Driver/Inc -I ../Drivers/STM32G4xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32G4xx/Include -I ../Drivers/CMSIS/Include -I ../Freertos/include -I ../Freertos/portable -I ../Core/Inc/drivers -I ../Core/Inc/bsp -I ../Core/Inc/app-I.\RTE\_rtos_g431-ID:\app\keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include-ID:\app\keil_v5\ARM\PACK\Keil\STM32G4xx_DFP\1.5.0\Drivers\CMSIS\Device\ST\STM32G4xx\Include-D__UVISION_VERSION="526" -D_RTE_ -DSTM32G431xx -DUSE_HAL_DRIVER -DSTM32G431xx-o rtos_g431\freertos_demo.o --omf_browse rtos_g431\freertos_demo.crf --depend rtos_g431\freertos_demo.d)
+I (../Core/Inc/app/freertos_demo.h)(0x6A1949DA)
+I (../Core/Inc/app/app_key.h)(0x6A194ADC)
 I (D:\app\keil_v5\ARM\ARMCC\include\stdint.h)(0x599EDB3E)
-I (../Core/Inc/drivers/drivers_Key_GetNum.h)(0x6A193992)
+I (D:\app\keil_v5\ARM\ARMCC\include\stdio.h)(0x599EDB3C)
+I (../Freertos/include/FreeRTOS.h)(0x69C136AA)
+I (D:\app\keil_v5\ARM\ARMCC\include\stddef.h)(0x599EDB3C)
+I (../Core/Inc/FreeRTOSConfig.h)(0x6A194AEB)
+I (../Drivers/CMSIS/Device/ST/STM32G4xx/Include/system_stm32g4xx.h)(0x6A180AE2)
+I (../Freertos/include/projdefs.h)(0x69C136AA)
+I (../Freertos/include/portable.h)(0x69C136AA)
+I (../Freertos/include/deprecated_definitions.h)(0x69C136AA)
+I (../Freertos/portable/portmacro.h)(0x69C136AC)
+I (../Freertos/include/mpu_wrappers.h)(0x69C136AA)
+I (../Freertos/include/task.h)(0x69C136AA)
+I (../Freertos/include/list.h)(0x69C136AA)
+F (..\Core\Src\bsp\bsp_Key_Scan.c)(0x6A1949DF)(--c99 -c --cpu Cortex-M4.fp -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32G4xx_HAL_Driver/Inc -I ../Drivers/STM32G4xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32G4xx/Include -I ../Drivers/CMSIS/Include -I ../Freertos/include -I ../Freertos/portable -I ../Core/Inc/drivers -I ../Core/Inc/bsp -I ../Core/Inc/app-I.\RTE\_rtos_g431-ID:\app\keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include-ID:\app\keil_v5\ARM\PACK\Keil\STM32G4xx_DFP\1.5.0\Drivers\CMSIS\Device\ST\STM32G4xx\Include-D__UVISION_VERSION="526" -D_RTE_ -DSTM32G431xx -DUSE_HAL_DRIVER -DSTM32G431xx-o rtos_g431\bsp_key_scan.o --omf_browse rtos_g431\bsp_key_scan.crf --depend rtos_g431\bsp_key_scan.d)
+I (../Core/Inc/bsp/bsp_key_scan.h)(0x6A1944F0)
+I (D:\app\keil_v5\ARM\ARMCC\include\stdint.h)(0x599EDB3E)
+I (../Core/Inc/drivers/drivers_Key_GetNum.h)(0x6A193AD3)
 F (..\Core\Src\drivers\drivers_Key_GetNum.c)(0x6A19368A)(--c99 -c --cpu Cortex-M4.fp -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32G4xx_HAL_Driver/Inc -I ../Drivers/STM32G4xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32G4xx/Include -I ../Drivers/CMSIS/Include -I ../Freertos/include -I ../Freertos/portable -I ../Core/Inc/drivers -I ../Core/Inc/bsp -I ../Core/Inc/app-I.\RTE\_rtos_g431-ID:\app\keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include-ID:\app\keil_v5\ARM\PACK\Keil\STM32G4xx_DFP\1.5.0\Drivers\CMSIS\Device\ST\STM32G4xx\Include-D__UVISION_VERSION="526" -D_RTE_ -DSTM32G431xx -DUSE_HAL_DRIVER -DSTM32G431xx-o rtos_g431\drivers_key_getnum.o --omf_browse rtos_g431\drivers_key_getnum.crf --depend rtos_g431\drivers_key_getnum.d)
-I (../Core/Inc/drivers/drivers_Key_GetNum.h)(0x6A193992)
+I (../Core/Inc/drivers/drivers_Key_GetNum.h)(0x6A193AD3)
 I (D:\app\keil_v5\ARM\ARMCC\include\stdint.h)(0x599EDB3E)
 I (../Core/Inc/gpio.h)(0x6A1904E9)
 I (../Core/Inc/main.h)(0x6A1904EA)
@@ -47,7 +76,7 @@ I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_tim.h)(0x6A180AE2)
 I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_tim_ex.h)(0x6A180AE2)
 I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_uart.h)(0x6A180AE2)
 I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_uart_ex.h)(0x6A180AE2)
-F (../Core/Src/main.c)(0x6A193946)(--c99 -c --cpu Cortex-M4.fp -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32G4xx_HAL_Driver/Inc -I ../Drivers/STM32G4xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32G4xx/Include -I ../Drivers/CMSIS/Include -I ../Freertos/include -I ../Freertos/portable -I ../Core/Inc/drivers -I ../Core/Inc/bsp -I ../Core/Inc/app-I.\RTE\_rtos_g431-ID:\app\keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include-ID:\app\keil_v5\ARM\PACK\Keil\STM32G4xx_DFP\1.5.0\Drivers\CMSIS\Device\ST\STM32G4xx\Include-D__UVISION_VERSION="526" -D_RTE_ -DSTM32G431xx -DUSE_HAL_DRIVER -DSTM32G431xx-o rtos_g431\main.o --omf_browse rtos_g431\main.crf --depend rtos_g431\main.d)
+F (../Core/Src/main.c)(0x6A194A2A)(--c99 -c --cpu Cortex-M4.fp -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32G4xx_HAL_Driver/Inc -I ../Drivers/STM32G4xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32G4xx/Include -I ../Drivers/CMSIS/Include -I ../Freertos/include -I ../Freertos/portable -I ../Core/Inc/drivers -I ../Core/Inc/bsp -I ../Core/Inc/app-I.\RTE\_rtos_g431-ID:\app\keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include-ID:\app\keil_v5\ARM\PACK\Keil\STM32G4xx_DFP\1.5.0\Drivers\CMSIS\Device\ST\STM32G4xx\Include-D__UVISION_VERSION="526" -D_RTE_ -DSTM32G431xx -DUSE_HAL_DRIVER -DSTM32G431xx-o rtos_g431\main.o --omf_browse rtos_g431\main.crf --depend rtos_g431\main.d)
 I (../Core/Inc/main.h)(0x6A1904EA)
 I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal.h)(0x6A180AE2)
 I (../Core/Inc/stm32g4xx_hal_conf.h)(0x6A1904EA)
@@ -80,50 +109,12 @@ I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_tim.h)(0x6A180AE2)
 I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_tim_ex.h)(0x6A180AE2)
 I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_uart.h)(0x6A180AE2)
 I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_uart_ex.h)(0x6A180AE2)
-I (../Core/Inc/tim.h)(0x6A1904EA)
 I (../Core/Inc/usart.h)(0x6A1904EA)
 I (../Core/Inc/gpio.h)(0x6A1904E9)
 I (D:\app\keil_v5\ARM\ARMCC\include\stdio.h)(0x599EDB3C)
-I (D:\app\keil_v5\ARM\ARMCC\include\string.h)(0x599EDB3C)
-I (../Core/Inc/app/app_key.h)(0x6A1936C5)
-I (../Core/Inc/bsp/bsp_key_scan.h)(0x6A193A3D)
-I (../Core/Inc/drivers/drivers_Key_GetNum.h)(0x6A193992)
+I (../Core/Inc/app/freertos_demo.h)(0x6A1949DA)
 F (../Core/Src/gpio.c)(0x6A193945)(--c99 -c --cpu Cortex-M4.fp -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32G4xx_HAL_Driver/Inc -I ../Drivers/STM32G4xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32G4xx/Include -I ../Drivers/CMSIS/Include -I ../Freertos/include -I ../Freertos/portable -I ../Core/Inc/drivers -I ../Core/Inc/bsp -I ../Core/Inc/app-I.\RTE\_rtos_g431-ID:\app\keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include-ID:\app\keil_v5\ARM\PACK\Keil\STM32G4xx_DFP\1.5.0\Drivers\CMSIS\Device\ST\STM32G4xx\Include-D__UVISION_VERSION="526" -D_RTE_ -DSTM32G431xx -DUSE_HAL_DRIVER -DSTM32G431xx-o rtos_g431\gpio.o --omf_browse rtos_g431\gpio.crf --depend rtos_g431\gpio.d)
 I (../Core/Inc/gpio.h)(0x6A1904E9)
-I (../Core/Inc/main.h)(0x6A1904EA)
-I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal.h)(0x6A180AE2)
-I (../Core/Inc/stm32g4xx_hal_conf.h)(0x6A1904EA)
-I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_rcc.h)(0x6A180AE2)
-I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_def.h)(0x6A180AE2)
-I (../Drivers/CMSIS/Device/ST/STM32G4xx/Include/stm32g4xx.h)(0x6A180AE2)
-I (../Drivers/CMSIS/Device/ST/STM32G4xx/Include/stm32g431xx.h)(0x6A180AE2)
-I (../Drivers/CMSIS/Include/core_cm4.h)(0x6A180AD0)
-I (D:\app\keil_v5\ARM\ARMCC\include\stdint.h)(0x599EDB3E)
-I (../Drivers/CMSIS/Include/cmsis_version.h)(0x6A180AD0)
-I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6A180AD0)
-I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6A180AD0)
-I (../Drivers/CMSIS/Include/mpu_armv7.h)(0x6A180AD0)
-I (../Drivers/CMSIS/Device/ST/STM32G4xx/Include/system_stm32g4xx.h)(0x6A180AE2)
-I (../Drivers/STM32G4xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6A180AE2)
-I (D:\app\keil_v5\ARM\ARMCC\include\stddef.h)(0x599EDB3C)
-I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_rcc_ex.h)(0x6A180AE2)
-I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_gpio.h)(0x6A180AE2)
-I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_gpio_ex.h)(0x6A180AE2)
-I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_dma.h)(0x6A180AE2)
-I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_dma_ex.h)(0x6A180AE2)
-I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_cortex.h)(0x6A180AE2)
-I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_exti.h)(0x6A180AE2)
-I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_flash.h)(0x6A180AE2)
-I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_flash_ex.h)(0x6A180AE2)
-I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_flash_ramfunc.h)(0x6A180AE2)
-I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_pwr.h)(0x6A180AE2)
-I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_pwr_ex.h)(0x6A180AE2)
-I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_tim.h)(0x6A180AE2)
-I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_tim_ex.h)(0x6A180AE2)
-I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_uart.h)(0x6A180AE2)
-I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_uart_ex.h)(0x6A180AE2)
-F (../Core/Src/tim.c)(0x6A1904EA)(--c99 -c --cpu Cortex-M4.fp -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32G4xx_HAL_Driver/Inc -I ../Drivers/STM32G4xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32G4xx/Include -I ../Drivers/CMSIS/Include -I ../Freertos/include -I ../Freertos/portable -I ../Core/Inc/drivers -I ../Core/Inc/bsp -I ../Core/Inc/app-I.\RTE\_rtos_g431-ID:\app\keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include-ID:\app\keil_v5\ARM\PACK\Keil\STM32G4xx_DFP\1.5.0\Drivers\CMSIS\Device\ST\STM32G4xx\Include-D__UVISION_VERSION="526" -D_RTE_ -DSTM32G431xx -DUSE_HAL_DRIVER -DSTM32G431xx-o rtos_g431\tim.o --omf_browse rtos_g431\tim.crf --depend rtos_g431\tim.d)
-I (../Core/Inc/tim.h)(0x6A1904EA)
 I (../Core/Inc/main.h)(0x6A1904EA)
 I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal.h)(0x6A180AE2)
 I (../Core/Inc/stm32g4xx_hal_conf.h)(0x6A1904EA)
@@ -190,7 +181,7 @@ I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_tim.h)(0x6A180AE2)
 I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_tim_ex.h)(0x6A180AE2)
 I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_uart.h)(0x6A180AE2)
 I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_uart_ex.h)(0x6A180AE2)
-F (../Core/Src/stm32g4xx_it.c)(0x6A193965)(--c99 -c --cpu Cortex-M4.fp -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32G4xx_HAL_Driver/Inc -I ../Drivers/STM32G4xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32G4xx/Include -I ../Drivers/CMSIS/Include -I ../Freertos/include -I ../Freertos/portable -I ../Core/Inc/drivers -I ../Core/Inc/bsp -I ../Core/Inc/app-I.\RTE\_rtos_g431-ID:\app\keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include-ID:\app\keil_v5\ARM\PACK\Keil\STM32G4xx_DFP\1.5.0\Drivers\CMSIS\Device\ST\STM32G4xx\Include-D__UVISION_VERSION="526" -D_RTE_ -DSTM32G431xx -DUSE_HAL_DRIVER -DSTM32G431xx-o rtos_g431\stm32g4xx_it.o --omf_browse rtos_g431\stm32g4xx_it.crf --depend rtos_g431\stm32g4xx_it.d)
+F (../Core/Src/stm32g4xx_it.c)(0x6A19439A)(--c99 -c --cpu Cortex-M4.fp -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32G4xx_HAL_Driver/Inc -I ../Drivers/STM32G4xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32G4xx/Include -I ../Drivers/CMSIS/Include -I ../Freertos/include -I ../Freertos/portable -I ../Core/Inc/drivers -I ../Core/Inc/bsp -I ../Core/Inc/app-I.\RTE\_rtos_g431-ID:\app\keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include-ID:\app\keil_v5\ARM\PACK\Keil\STM32G4xx_DFP\1.5.0\Drivers\CMSIS\Device\ST\STM32G4xx\Include-D__UVISION_VERSION="526" -D_RTE_ -DSTM32G431xx -DUSE_HAL_DRIVER -DSTM32G431xx-o rtos_g431\stm32g4xx_it.o --omf_browse rtos_g431\stm32g4xx_it.crf --depend rtos_g431\stm32g4xx_it.d)
 I (../Core/Inc/main.h)(0x6A1904EA)
 I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal.h)(0x6A180AE2)
 I (../Core/Inc/stm32g4xx_hal_conf.h)(0x6A1904EA)
@@ -223,7 +214,7 @@ I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_tim.h)(0x6A180AE2)
 I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_tim_ex.h)(0x6A180AE2)
 I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_uart.h)(0x6A180AE2)
 I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_uart_ex.h)(0x6A180AE2)
-I (../Core/Inc/stm32g4xx_it.h)(0x6A1904EA)
+I (../Core/Inc/stm32g4xx_it.h)(0x6A194378)
 F (../Core/Src/stm32g4xx_hal_msp.c)(0x6A1904EA)(--c99 -c --cpu Cortex-M4.fp -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32G4xx_HAL_Driver/Inc -I ../Drivers/STM32G4xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32G4xx/Include -I ../Drivers/CMSIS/Include -I ../Freertos/include -I ../Freertos/portable -I ../Core/Inc/drivers -I ../Core/Inc/bsp -I ../Core/Inc/app-I.\RTE\_rtos_g431-ID:\app\keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include-ID:\app\keil_v5\ARM\PACK\Keil\STM32G4xx_DFP\1.5.0\Drivers\CMSIS\Device\ST\STM32G4xx\Include-D__UVISION_VERSION="526" -D_RTE_ -DSTM32G431xx -DUSE_HAL_DRIVER -DSTM32G431xx-o rtos_g431\stm32g4xx_hal_msp.o --omf_browse rtos_g431\stm32g4xx_hal_msp.crf --depend rtos_g431\stm32g4xx_hal_msp.d)
 I (../Core/Inc/main.h)(0x6A1904EA)
 I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal.h)(0x6A180AE2)
@@ -354,6 +345,70 @@ I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_tim_ex.h)(0x6A180AE2)
 I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_uart.h)(0x6A180AE2)
 I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_uart_ex.h)(0x6A180AE2)
 F (../Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_pwr_ex.c)(0x6A180AE2)(--c99 -c --cpu Cortex-M4.fp -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32G4xx_HAL_Driver/Inc -I ../Drivers/STM32G4xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32G4xx/Include -I ../Drivers/CMSIS/Include -I ../Freertos/include -I ../Freertos/portable -I ../Core/Inc/drivers -I ../Core/Inc/bsp -I ../Core/Inc/app-I.\RTE\_rtos_g431-ID:\app\keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include-ID:\app\keil_v5\ARM\PACK\Keil\STM32G4xx_DFP\1.5.0\Drivers\CMSIS\Device\ST\STM32G4xx\Include-D__UVISION_VERSION="526" -D_RTE_ -DSTM32G431xx -DUSE_HAL_DRIVER -DSTM32G431xx-o rtos_g431\stm32g4xx_hal_pwr_ex.o --omf_browse rtos_g431\stm32g4xx_hal_pwr_ex.crf --depend rtos_g431\stm32g4xx_hal_pwr_ex.d)
+I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal.h)(0x6A180AE2)
+I (../Core/Inc/stm32g4xx_hal_conf.h)(0x6A1904EA)
+I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_rcc.h)(0x6A180AE2)
+I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_def.h)(0x6A180AE2)
+I (../Drivers/CMSIS/Device/ST/STM32G4xx/Include/stm32g4xx.h)(0x6A180AE2)
+I (../Drivers/CMSIS/Device/ST/STM32G4xx/Include/stm32g431xx.h)(0x6A180AE2)
+I (../Drivers/CMSIS/Include/core_cm4.h)(0x6A180AD0)
+I (D:\app\keil_v5\ARM\ARMCC\include\stdint.h)(0x599EDB3E)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x6A180AD0)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6A180AD0)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6A180AD0)
+I (../Drivers/CMSIS/Include/mpu_armv7.h)(0x6A180AD0)
+I (../Drivers/CMSIS/Device/ST/STM32G4xx/Include/system_stm32g4xx.h)(0x6A180AE2)
+I (../Drivers/STM32G4xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6A180AE2)
+I (D:\app\keil_v5\ARM\ARMCC\include\stddef.h)(0x599EDB3C)
+I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_rcc_ex.h)(0x6A180AE2)
+I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_gpio.h)(0x6A180AE2)
+I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_gpio_ex.h)(0x6A180AE2)
+I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_dma.h)(0x6A180AE2)
+I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_dma_ex.h)(0x6A180AE2)
+I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_cortex.h)(0x6A180AE2)
+I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_exti.h)(0x6A180AE2)
+I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_flash.h)(0x6A180AE2)
+I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_flash_ex.h)(0x6A180AE2)
+I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_flash_ramfunc.h)(0x6A180AE2)
+I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_pwr.h)(0x6A180AE2)
+I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_pwr_ex.h)(0x6A180AE2)
+I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_tim.h)(0x6A180AE2)
+I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_tim_ex.h)(0x6A180AE2)
+I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_uart.h)(0x6A180AE2)
+I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_uart_ex.h)(0x6A180AE2)
+F (../Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_uart.c)(0x6A180AE2)(--c99 -c --cpu Cortex-M4.fp -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32G4xx_HAL_Driver/Inc -I ../Drivers/STM32G4xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32G4xx/Include -I ../Drivers/CMSIS/Include -I ../Freertos/include -I ../Freertos/portable -I ../Core/Inc/drivers -I ../Core/Inc/bsp -I ../Core/Inc/app-I.\RTE\_rtos_g431-ID:\app\keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include-ID:\app\keil_v5\ARM\PACK\Keil\STM32G4xx_DFP\1.5.0\Drivers\CMSIS\Device\ST\STM32G4xx\Include-D__UVISION_VERSION="526" -D_RTE_ -DSTM32G431xx -DUSE_HAL_DRIVER -DSTM32G431xx-o rtos_g431\stm32g4xx_hal_uart.o --omf_browse rtos_g431\stm32g4xx_hal_uart.crf --depend rtos_g431\stm32g4xx_hal_uart.d)
+I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal.h)(0x6A180AE2)
+I (../Core/Inc/stm32g4xx_hal_conf.h)(0x6A1904EA)
+I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_rcc.h)(0x6A180AE2)
+I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_def.h)(0x6A180AE2)
+I (../Drivers/CMSIS/Device/ST/STM32G4xx/Include/stm32g4xx.h)(0x6A180AE2)
+I (../Drivers/CMSIS/Device/ST/STM32G4xx/Include/stm32g431xx.h)(0x6A180AE2)
+I (../Drivers/CMSIS/Include/core_cm4.h)(0x6A180AD0)
+I (D:\app\keil_v5\ARM\ARMCC\include\stdint.h)(0x599EDB3E)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x6A180AD0)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6A180AD0)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6A180AD0)
+I (../Drivers/CMSIS/Include/mpu_armv7.h)(0x6A180AD0)
+I (../Drivers/CMSIS/Device/ST/STM32G4xx/Include/system_stm32g4xx.h)(0x6A180AE2)
+I (../Drivers/STM32G4xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6A180AE2)
+I (D:\app\keil_v5\ARM\ARMCC\include\stddef.h)(0x599EDB3C)
+I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_rcc_ex.h)(0x6A180AE2)
+I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_gpio.h)(0x6A180AE2)
+I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_gpio_ex.h)(0x6A180AE2)
+I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_dma.h)(0x6A180AE2)
+I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_dma_ex.h)(0x6A180AE2)
+I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_cortex.h)(0x6A180AE2)
+I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_exti.h)(0x6A180AE2)
+I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_flash.h)(0x6A180AE2)
+I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_flash_ex.h)(0x6A180AE2)
+I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_flash_ramfunc.h)(0x6A180AE2)
+I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_pwr.h)(0x6A180AE2)
+I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_pwr_ex.h)(0x6A180AE2)
+I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_tim.h)(0x6A180AE2)
+I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_tim_ex.h)(0x6A180AE2)
+I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_uart.h)(0x6A180AE2)
+I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_uart_ex.h)(0x6A180AE2)
+F (../Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_uart_ex.c)(0x6A180AE2)(--c99 -c --cpu Cortex-M4.fp -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32G4xx_HAL_Driver/Inc -I ../Drivers/STM32G4xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32G4xx/Include -I ../Drivers/CMSIS/Include -I ../Freertos/include -I ../Freertos/portable -I ../Core/Inc/drivers -I ../Core/Inc/bsp -I ../Core/Inc/app-I.\RTE\_rtos_g431-ID:\app\keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include-ID:\app\keil_v5\ARM\PACK\Keil\STM32G4xx_DFP\1.5.0\Drivers\CMSIS\Device\ST\STM32G4xx\Include-D__UVISION_VERSION="526" -D_RTE_ -DSTM32G431xx -DUSE_HAL_DRIVER -DSTM32G431xx-o rtos_g431\stm32g4xx_hal_uart_ex.o --omf_browse rtos_g431\stm32g4xx_hal_uart_ex.crf --depend rtos_g431\stm32g4xx_hal_uart_ex.d)
 I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal.h)(0x6A180AE2)
 I (../Core/Inc/stm32g4xx_hal_conf.h)(0x6A1904EA)
 I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_rcc.h)(0x6A180AE2)
@@ -769,70 +824,6 @@ I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_tim.h)(0x6A180AE2)
 I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_tim_ex.h)(0x6A180AE2)
 I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_uart.h)(0x6A180AE2)
 I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_uart_ex.h)(0x6A180AE2)
-F (../Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_uart.c)(0x6A180AE2)(--c99 -c --cpu Cortex-M4.fp -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32G4xx_HAL_Driver/Inc -I ../Drivers/STM32G4xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32G4xx/Include -I ../Drivers/CMSIS/Include -I ../Freertos/include -I ../Freertos/portable -I ../Core/Inc/drivers -I ../Core/Inc/bsp -I ../Core/Inc/app-I.\RTE\_rtos_g431-ID:\app\keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include-ID:\app\keil_v5\ARM\PACK\Keil\STM32G4xx_DFP\1.5.0\Drivers\CMSIS\Device\ST\STM32G4xx\Include-D__UVISION_VERSION="526" -D_RTE_ -DSTM32G431xx -DUSE_HAL_DRIVER -DSTM32G431xx-o rtos_g431\stm32g4xx_hal_uart.o --omf_browse rtos_g431\stm32g4xx_hal_uart.crf --depend rtos_g431\stm32g4xx_hal_uart.d)
-I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal.h)(0x6A180AE2)
-I (../Core/Inc/stm32g4xx_hal_conf.h)(0x6A1904EA)
-I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_rcc.h)(0x6A180AE2)
-I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_def.h)(0x6A180AE2)
-I (../Drivers/CMSIS/Device/ST/STM32G4xx/Include/stm32g4xx.h)(0x6A180AE2)
-I (../Drivers/CMSIS/Device/ST/STM32G4xx/Include/stm32g431xx.h)(0x6A180AE2)
-I (../Drivers/CMSIS/Include/core_cm4.h)(0x6A180AD0)
-I (D:\app\keil_v5\ARM\ARMCC\include\stdint.h)(0x599EDB3E)
-I (../Drivers/CMSIS/Include/cmsis_version.h)(0x6A180AD0)
-I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6A180AD0)
-I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6A180AD0)
-I (../Drivers/CMSIS/Include/mpu_armv7.h)(0x6A180AD0)
-I (../Drivers/CMSIS/Device/ST/STM32G4xx/Include/system_stm32g4xx.h)(0x6A180AE2)
-I (../Drivers/STM32G4xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6A180AE2)
-I (D:\app\keil_v5\ARM\ARMCC\include\stddef.h)(0x599EDB3C)
-I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_rcc_ex.h)(0x6A180AE2)
-I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_gpio.h)(0x6A180AE2)
-I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_gpio_ex.h)(0x6A180AE2)
-I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_dma.h)(0x6A180AE2)
-I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_dma_ex.h)(0x6A180AE2)
-I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_cortex.h)(0x6A180AE2)
-I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_exti.h)(0x6A180AE2)
-I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_flash.h)(0x6A180AE2)
-I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_flash_ex.h)(0x6A180AE2)
-I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_flash_ramfunc.h)(0x6A180AE2)
-I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_pwr.h)(0x6A180AE2)
-I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_pwr_ex.h)(0x6A180AE2)
-I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_tim.h)(0x6A180AE2)
-I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_tim_ex.h)(0x6A180AE2)
-I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_uart.h)(0x6A180AE2)
-I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_uart_ex.h)(0x6A180AE2)
-F (../Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_uart_ex.c)(0x6A180AE2)(--c99 -c --cpu Cortex-M4.fp -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32G4xx_HAL_Driver/Inc -I ../Drivers/STM32G4xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32G4xx/Include -I ../Drivers/CMSIS/Include -I ../Freertos/include -I ../Freertos/portable -I ../Core/Inc/drivers -I ../Core/Inc/bsp -I ../Core/Inc/app-I.\RTE\_rtos_g431-ID:\app\keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include-ID:\app\keil_v5\ARM\PACK\Keil\STM32G4xx_DFP\1.5.0\Drivers\CMSIS\Device\ST\STM32G4xx\Include-D__UVISION_VERSION="526" -D_RTE_ -DSTM32G431xx -DUSE_HAL_DRIVER -DSTM32G431xx-o rtos_g431\stm32g4xx_hal_uart_ex.o --omf_browse rtos_g431\stm32g4xx_hal_uart_ex.crf --depend rtos_g431\stm32g4xx_hal_uart_ex.d)
-I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal.h)(0x6A180AE2)
-I (../Core/Inc/stm32g4xx_hal_conf.h)(0x6A1904EA)
-I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_rcc.h)(0x6A180AE2)
-I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_def.h)(0x6A180AE2)
-I (../Drivers/CMSIS/Device/ST/STM32G4xx/Include/stm32g4xx.h)(0x6A180AE2)
-I (../Drivers/CMSIS/Device/ST/STM32G4xx/Include/stm32g431xx.h)(0x6A180AE2)
-I (../Drivers/CMSIS/Include/core_cm4.h)(0x6A180AD0)
-I (D:\app\keil_v5\ARM\ARMCC\include\stdint.h)(0x599EDB3E)
-I (../Drivers/CMSIS/Include/cmsis_version.h)(0x6A180AD0)
-I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6A180AD0)
-I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6A180AD0)
-I (../Drivers/CMSIS/Include/mpu_armv7.h)(0x6A180AD0)
-I (../Drivers/CMSIS/Device/ST/STM32G4xx/Include/system_stm32g4xx.h)(0x6A180AE2)
-I (../Drivers/STM32G4xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6A180AE2)
-I (D:\app\keil_v5\ARM\ARMCC\include\stddef.h)(0x599EDB3C)
-I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_rcc_ex.h)(0x6A180AE2)
-I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_gpio.h)(0x6A180AE2)
-I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_gpio_ex.h)(0x6A180AE2)
-I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_dma.h)(0x6A180AE2)
-I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_dma_ex.h)(0x6A180AE2)
-I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_cortex.h)(0x6A180AE2)
-I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_exti.h)(0x6A180AE2)
-I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_flash.h)(0x6A180AE2)
-I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_flash_ex.h)(0x6A180AE2)
-I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_flash_ramfunc.h)(0x6A180AE2)
-I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_pwr.h)(0x6A180AE2)
-I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_pwr_ex.h)(0x6A180AE2)
-I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_tim.h)(0x6A180AE2)
-I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_tim_ex.h)(0x6A180AE2)
-I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_uart.h)(0x6A180AE2)
-I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_uart_ex.h)(0x6A180AE2)
 F (../Core/Src/system_stm32g4xx.c)(0x6A180AE2)(--c99 -c --cpu Cortex-M4.fp -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32G4xx_HAL_Driver/Inc -I ../Drivers/STM32G4xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32G4xx/Include -I ../Drivers/CMSIS/Include -I ../Freertos/include -I ../Freertos/portable -I ../Core/Inc/drivers -I ../Core/Inc/bsp -I ../Core/Inc/app-I.\RTE\_rtos_g431-ID:\app\keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include-ID:\app\keil_v5\ARM\PACK\Keil\STM32G4xx_DFP\1.5.0\Drivers\CMSIS\Device\ST\STM32G4xx\Include-D__UVISION_VERSION="526" -D_RTE_ -DSTM32G431xx -DUSE_HAL_DRIVER -DSTM32G431xx-o rtos_g431\system_stm32g4xx.o --omf_browse rtos_g431\system_stm32g4xx.crf --depend rtos_g431\system_stm32g4xx.d)
 I (../Drivers/CMSIS/Device/ST/STM32G4xx/Include/stm32g4xx.h)(0x6A180AE2)
 I (../Drivers/CMSIS/Device/ST/STM32G4xx/Include/stm32g431xx.h)(0x6A180AE2)
@@ -869,7 +860,8 @@ F (..\Freertos\croutine.c)(0x69C136AA)(--c99 -c --cpu Cortex-M4.fp -D__MICROLIB 
 I (../Freertos/include/FreeRTOS.h)(0x69C136AA)
 I (D:\app\keil_v5\ARM\ARMCC\include\stddef.h)(0x599EDB3C)
 I (D:\app\keil_v5\ARM\ARMCC\include\stdint.h)(0x599EDB3E)
-I (../Core/Inc/FreeRTOSConfig.h)(0x6A181A26)
+I (../Core/Inc/FreeRTOSConfig.h)(0x6A194AEB)
+I (../Drivers/CMSIS/Device/ST/STM32G4xx/Include/system_stm32g4xx.h)(0x6A180AE2)
 I (../Freertos/include/projdefs.h)(0x69C136AA)
 I (../Freertos/include/portable.h)(0x69C136AA)
 I (../Freertos/include/deprecated_definitions.h)(0x69C136AA)
@@ -883,7 +875,8 @@ I (D:\app\keil_v5\ARM\ARMCC\include\stdlib.h)(0x599EDB3C)
 I (../Freertos/include/FreeRTOS.h)(0x69C136AA)
 I (D:\app\keil_v5\ARM\ARMCC\include\stddef.h)(0x599EDB3C)
 I (D:\app\keil_v5\ARM\ARMCC\include\stdint.h)(0x599EDB3E)
-I (../Core/Inc/FreeRTOSConfig.h)(0x6A181A26)
+I (../Core/Inc/FreeRTOSConfig.h)(0x6A194AEB)
+I (../Drivers/CMSIS/Device/ST/STM32G4xx/Include/system_stm32g4xx.h)(0x6A180AE2)
 I (../Freertos/include/projdefs.h)(0x69C136AA)
 I (../Freertos/include/portable.h)(0x69C136AA)
 I (../Freertos/include/deprecated_definitions.h)(0x69C136AA)
@@ -898,7 +891,8 @@ I (D:\app\keil_v5\ARM\ARMCC\include\stdlib.h)(0x599EDB3C)
 I (../Freertos/include/FreeRTOS.h)(0x69C136AA)
 I (D:\app\keil_v5\ARM\ARMCC\include\stddef.h)(0x599EDB3C)
 I (D:\app\keil_v5\ARM\ARMCC\include\stdint.h)(0x599EDB3E)
-I (../Core/Inc/FreeRTOSConfig.h)(0x6A181A26)
+I (../Core/Inc/FreeRTOSConfig.h)(0x6A194AEB)
+I (../Drivers/CMSIS/Device/ST/STM32G4xx/Include/system_stm32g4xx.h)(0x6A180AE2)
 I (../Freertos/include/projdefs.h)(0x69C136AA)
 I (../Freertos/include/portable.h)(0x69C136AA)
 I (../Freertos/include/deprecated_definitions.h)(0x69C136AA)
@@ -911,7 +905,8 @@ I (D:\app\keil_v5\ARM\ARMCC\include\string.h)(0x599EDB3C)
 I (../Freertos/include/FreeRTOS.h)(0x69C136AA)
 I (D:\app\keil_v5\ARM\ARMCC\include\stddef.h)(0x599EDB3C)
 I (D:\app\keil_v5\ARM\ARMCC\include\stdint.h)(0x599EDB3E)
-I (../Core/Inc/FreeRTOSConfig.h)(0x6A181A26)
+I (../Core/Inc/FreeRTOSConfig.h)(0x6A194AEB)
+I (../Drivers/CMSIS/Device/ST/STM32G4xx/Include/system_stm32g4xx.h)(0x6A180AE2)
 I (../Freertos/include/projdefs.h)(0x69C136AA)
 I (../Freertos/include/portable.h)(0x69C136AA)
 I (../Freertos/include/deprecated_definitions.h)(0x69C136AA)
@@ -926,7 +921,8 @@ I (D:\app\keil_v5\ARM\ARMCC\include\string.h)(0x599EDB3C)
 I (../Freertos/include/FreeRTOS.h)(0x69C136AA)
 I (D:\app\keil_v5\ARM\ARMCC\include\stddef.h)(0x599EDB3C)
 I (D:\app\keil_v5\ARM\ARMCC\include\stdint.h)(0x599EDB3E)
-I (../Core/Inc/FreeRTOSConfig.h)(0x6A181A26)
+I (../Core/Inc/FreeRTOSConfig.h)(0x6A194AEB)
+I (../Drivers/CMSIS/Device/ST/STM32G4xx/Include/system_stm32g4xx.h)(0x6A180AE2)
 I (../Freertos/include/projdefs.h)(0x69C136AA)
 I (../Freertos/include/portable.h)(0x69C136AA)
 I (../Freertos/include/deprecated_definitions.h)(0x69C136AA)
@@ -941,7 +937,8 @@ I (D:\app\keil_v5\ARM\ARMCC\include\stdlib.h)(0x599EDB3C)
 I (../Freertos/include/FreeRTOS.h)(0x69C136AA)
 I (D:\app\keil_v5\ARM\ARMCC\include\stddef.h)(0x599EDB3C)
 I (D:\app\keil_v5\ARM\ARMCC\include\stdint.h)(0x599EDB3E)
-I (../Core/Inc/FreeRTOSConfig.h)(0x6A181A26)
+I (../Core/Inc/FreeRTOSConfig.h)(0x6A194AEB)
+I (../Drivers/CMSIS/Device/ST/STM32G4xx/Include/system_stm32g4xx.h)(0x6A180AE2)
 I (../Freertos/include/projdefs.h)(0x69C136AA)
 I (../Freertos/include/portable.h)(0x69C136AA)
 I (../Freertos/include/deprecated_definitions.h)(0x69C136AA)
@@ -956,7 +953,8 @@ I (D:\app\keil_v5\ARM\ARMCC\include\stdlib.h)(0x599EDB3C)
 I (../Freertos/include/FreeRTOS.h)(0x69C136AA)
 I (D:\app\keil_v5\ARM\ARMCC\include\stddef.h)(0x599EDB3C)
 I (D:\app\keil_v5\ARM\ARMCC\include\stdint.h)(0x599EDB3E)
-I (../Core/Inc/FreeRTOSConfig.h)(0x6A181A26)
+I (../Core/Inc/FreeRTOSConfig.h)(0x6A194AEB)
+I (../Drivers/CMSIS/Device/ST/STM32G4xx/Include/system_stm32g4xx.h)(0x6A180AE2)
 I (../Freertos/include/projdefs.h)(0x69C136AA)
 I (../Freertos/include/portable.h)(0x69C136AA)
 I (../Freertos/include/deprecated_definitions.h)(0x69C136AA)
@@ -968,7 +966,8 @@ F (..\Freertos\portable\port.c)(0x69C136AC)(--c99 -c --cpu Cortex-M4.fp -D__MICR
 I (../Freertos/include/FreeRTOS.h)(0x69C136AA)
 I (D:\app\keil_v5\ARM\ARMCC\include\stddef.h)(0x599EDB3C)
 I (D:\app\keil_v5\ARM\ARMCC\include\stdint.h)(0x599EDB3E)
-I (../Core/Inc/FreeRTOSConfig.h)(0x6A181A26)
+I (../Core/Inc/FreeRTOSConfig.h)(0x6A194AEB)
+I (../Drivers/CMSIS/Device/ST/STM32G4xx/Include/system_stm32g4xx.h)(0x6A180AE2)
 I (../Freertos/include/projdefs.h)(0x69C136AA)
 I (../Freertos/include/portable.h)(0x69C136AA)
 I (../Freertos/include/deprecated_definitions.h)(0x69C136AA)

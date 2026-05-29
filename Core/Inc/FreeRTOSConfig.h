@@ -1,11 +1,13 @@
 #ifndef FREERTOS_CONFIG_H
 #define FREERTOS_CONFIG_H
 
+#include "system_stm32g4xx.h"
+
 /*-------------------------- 1. 基础内核配置 --------------------------*/
 #define configUSE_PREEMPTION                    1           // 1=抢占式调度器（必须开，默认）
 #define configUSE_IDLE_HOOK                     0           // 0=关闭空闲任务钩子（新手不用）
 #define configUSE_TICK_HOOK                     0           // 0=关闭时钟节拍钩子
-#define configCPU_CLOCK_HZ                      ( ( unsigned long ) 170000000 )  // STM32G431 主频 170MHz
+#define configCPU_CLOCK_HZ                      ( SystemCoreClock )
 #define configTICK_RATE_HZ                      ( ( TickType_t ) 1000 )          // 系统时钟节拍 1ms
 #define configMAX_PRIORITIES                    ( 5 )       // 任务优先级数量（够用即可）
 #define configMINIMAL_STACK_SIZE                ( ( unsigned short ) 128 )      // 空闲任务栈大小（字）

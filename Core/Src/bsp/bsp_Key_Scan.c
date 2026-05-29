@@ -12,12 +12,24 @@ void key_scan(void)
   count++;
   if(count >= 20)   //每20ms扫描一次按键状态
   {
+    count = 0;
     prev_key_state = curr_key_state;
     curr_key_state = key_getstate();
     if((prev_key_state != 0) && (curr_key_state == 0))
     {
       key_number = prev_key_state;
-      count = 0;
     }
   }
 }
+
+uint8_t key_get_event(void)
+{
+  uint8_t temp = key_number;
+  if(temp != 0)
+  {
+    key_number = 0;
+    return temp;
+  }
+  return 0;
+}
+

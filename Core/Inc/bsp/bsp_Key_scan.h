@@ -3,8 +3,9 @@
 
 #include "stdint.h"
 
-extern volatile uint8_t key_number;
 
 void key_scan(void);
+uint8_t key_get_event(void);
+
 
 #endif

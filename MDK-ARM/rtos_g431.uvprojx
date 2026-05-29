@@ -403,6 +403,11 @@
               <FilePath>..\Core\Inc\app\app_key.h</FilePath>
             </File>
             <File>
+              <FileName>freertos_demo.h</FileName>
+              <FileType>5</FileType>
+              <FilePath>..\Core\Inc\app\freertos_demo.h</FilePath>
+            </File>
+            <File>
               <FileName>bsp_Key_scan.h</FileName>
               <FileType>5</FileType>
               <FilePath>..\Core\Inc\bsp\bsp_Key_scan.h</FilePath>
@@ -416,6 +421,11 @@
               <FileName>app_Key.c</FileName>
               <FileType>1</FileType>
               <FilePath>..\Core\Src\app\app_Key.c</FilePath>
+            </File>
+            <File>
+              <FileName>freertos_demo.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\Core\Src\app\freertos_demo.c</FilePath>
             </File>
             <File>
               <FileName>bsp_Key_Scan.c</FileName>
@@ -436,11 +446,6 @@
               <FileName>gpio.c</FileName>
               <FileType>1</FileType>
               <FilePath>../Core/Src/gpio.c</FilePath>
-            </File>
-            <File>
-              <FileName>tim.c</FileName>
-              <FileType>1</FileType>
-              <FilePath>../Core/Src/tim.c</FilePath>
             </File>
             <File>
               <FileName>usart.c</FileName>
@@ -481,6 +486,16 @@
               <FileName>stm32g4xx_hal_pwr_ex.c</FileName>
               <FileType>1</FileType>
               <FilePath>../Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_pwr_ex.c</FilePath>
+            </File>
+            <File>
+              <FileName>stm32g4xx_hal_uart.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>../Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_uart.c</FilePath>
+            </File>
+            <File>
+              <FileName>stm32g4xx_hal_uart_ex.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>../Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_uart_ex.c</FilePath>
             </File>
             <File>
               <FileName>stm32g4xx_hal.c</FileName>
@@ -541,16 +556,6 @@
               <FileName>stm32g4xx_hal_cortex.c</FileName>
               <FileType>1</FileType>
               <FilePath>../Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_cortex.c</FilePath>
-            </File>
-            <File>
-              <FileName>stm32g4xx_hal_uart.c</FileName>
-              <FileType>1</FileType>
-              <FilePath>../Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_uart.c</FilePath>
-            </File>
-            <File>
-              <FileName>stm32g4xx_hal_uart_ex.c</FileName>
-              <FileType>1</FileType>
-              <FilePath>../Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_uart_ex.c</FilePath>
             </File>
           </Files>
         </Group>
